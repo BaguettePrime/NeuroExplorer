@@ -68,7 +68,7 @@ delta/theta. These "fingerprints" are consistent across species and can predict 
 for both clinical and preclinical pharmaco-EEG methodology, standardizing how spectral biomarkers
 are measured and reported.
 
-**ML-based classification** — Platforms like PsychoGenics' NeuroCube train ML classifiers on
+**ML-based classification** — Platforms train ML classifiers on
 databases of hundreds of reference drug EEG recordings. A novel compound's spectral profile is
 compared against this database to predict its therapeutic application — before any behavioral
 testing or clinical trials.
